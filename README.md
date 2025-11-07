@@ -19,7 +19,7 @@ b: 255
 
 ## Task 2: Autonomous Movement
 
-Execute the following code first
+Execute the following code first,
 
 ```
 cd path/to/your/workspace/src
@@ -28,7 +28,7 @@ cd ..
 colcon build --symlink-install
 ```
 
-After building the code, re-source underlay and overlay
+After building the code, re-source underlay and overlay,
 
 ```
 cd ~
@@ -36,7 +36,7 @@ source /opt/ros/jazzy/install/setup.bash
 source install/setup.bash
 ```
 
-Run turtlesim node to create simulation execution environment
+Run turtlesim node to create simulation execution environment,
 
 ```
 ros2 run turtlesim turtlesim_node
@@ -61,5 +61,43 @@ To execute a constant circular motion on turtlesim with a pre-defined radius siz
 ros2 run turtlesim_pde4430 circle_mover
 ```
 
-Observe the linear movement on turtlesim
+Observe the circular movement on turtlesim
 ![circle_mover.py execution on turtlesim](resource/circle_mover.png)
+
+### figure8_mover.py
+
+To execute a figure 8 movement on turtlesim,
+
+```
+ros2 run turtlesim_pde4430 figure8_mover
+```
+
+Observe the figure 8 pattern
+![figure8_mover.py execution on turtlesim](resource/figure8_mover.png)
+
+### roomba_mover.py
+
+To execute a roomba sweep movement,
+
+```
+ros2 run turtlesim_pde4430 roomba_mover
+```
+
+Observe the roomba sweep pattern movement on turtlesim
+![roomba_mover.py execution on turtlesim](resource/roomba_mover.png)
+
+### swarm_mover.py
+
+TBD
+
+## Task 3: User input and advanced interaction
+
+### speed_setter.py
+
+The user can input a custom linear and angular velocity when a parameter is initialized
+
+```
+ros2 run turtlesim_pde4430 speed_setter --ros-args -p linear_x:=1.5 -p angular:=2.0
+```
+
+Be default, if a parameter is not mentioned in the run command, it will be set to 0.
