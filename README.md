@@ -72,7 +72,7 @@ To execute a figure 8 movement on turtlesim,
 ros2 run turtlesim_pde4430 figure8_mover
 ```
 
-Observe the figure 8 pattern
+Observe the figure 8 movement pattern
 ![figure8_mover.py execution on turtlesim](resource/figure8_mover.png)
 
 ### roomba_mover.py
