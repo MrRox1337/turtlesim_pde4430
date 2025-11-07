@@ -1,5 +1,5 @@
 from setuptools import find_packages, setup
-
+ 
 package_name = 'turtlesim_pde4430'
 
 setup(
@@ -15,7 +15,7 @@ setup(
     zip_safe=True,
     maintainer='aman',
     maintainer_email='amanrox97@gmail.com',
-    description='TODO: Package description',
+    description='Turtlesim exercises for PDE4430 Mobile Robotics Formative Assessment',
     license='TODO: License declaration',
     extras_require={
         'test': [
@@ -24,6 +24,9 @@ setup(
     },
     entry_points={
         'console_scripts': [
+            'straight_mover = turtlesim_pde4430.straight_mover:main',
+            'circle_mover = turtlesim_pde4430.circle_mover:main',
+            'figure8_mover = turtlesim_pde4430.figure8_mover:main',
         ],
     },
 )
