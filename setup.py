@@ -27,6 +27,8 @@ setup(
             'straight_mover = turtlesim_pde4430.straight_mover:main',
             'circle_mover = turtlesim_pde4430.circle_mover:main',
             'figure8_mover = turtlesim_pde4430.figure8_mover:main',
+            'roomba_mover = turtlesim_pde4430.roomba_mover:main',
+            'speed_setter = turtlesim_pde4430.speed_setter:main',
         ],
     },
 )
